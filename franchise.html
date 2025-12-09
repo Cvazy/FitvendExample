@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitvend - Франшиза</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+        
+        .page-container {
+            width: 100%;
+            min-height: 100vh;
+        }
+        
+        .page-image {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        
+        .nav-link {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: #e63329;
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: background 0.3s;
+            z-index: 1000;
+        }
+        
+        .nav-link:hover {
+            background: #c42920;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-link {
+                padding: 12px 18px;
+                font-size: 14px;
+                bottom: 15px;
+                left: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <picture>
+            <source media="(max-width: 768px)" srcset="images/page2-mobile.jpg">
+            <source media="(min-width: 769px)" srcset="images/page2.jpg">
+            <img src="images/page2.jpg" alt="Fitvend - Франшиза" class="page-image">
+        </picture>
+    </div>
+    <a href="index.html" class="nav-link">← О нас</a>
+</body>
+</html>
